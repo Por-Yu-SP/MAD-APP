@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "44812720253",
+    "project_id": "madassignment-2c160",
+    "storage_bucket": "madassignment-2c160.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:44812720253:android:7105a927fce4419d08b914",
+        "android_client_info": {
+          "package_name": "com.example.mad_project_v1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW3m95ZdT9F5Mnpg7XPvhujm4XAN5JgAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
